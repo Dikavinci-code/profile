@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;500;700");
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+
+  .profile_pic {
+    width: 200px;
+    height: 200px;
+  }
+
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+
+  .box1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile_pic {
+    width: 150px;
+    height: 150px;
+    order: -1;
+  }
+
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+
+  .box1 {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  }
+
+  .profile_pic {
+    width: 120px;
+    height: 120px;
+  }
+
+}
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Open Sans', sans-serif;
+  /* background-color: blue; */
+  background-image: url('images/20230811_172539.webp');
+}
+
+header {
+  text-align: center;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background-color: white;
+
+}
+
+.border {
+  border: 5px solid red;
+}
+
+.no_decoration {
+  text-decoration: none;
+  list-style: none;
+}
+
+.color_blue {
+  background-color: #483D8B;
+  opacity: 1;
+}
+
+#left_panel {
+  margin-left: 0px;
+  width: 20vw;
+  height: 100vh;
+}
+
+#right_panel {
+  margin-right: 0px;
+  width: 20vw;
+  height: 100vh;
+}
+
+#center_panel {
+  width: 60vw;
+  height: 100vh;
+  padding: 70px;
+  padding-top: 100px;
+  margin: 0 auto;
+
+}
+
+.color_white {
+  background-color: white;
+}
+
+.opacity-05 {
+  opacity: 0.5;
+}
+
+#opacity-1 {
+  opacity: 1;
+}
+
+.container {
+  margin-top: 85px;
+  /* display: flex; */
+  /* default as flex-direction: row; */
+  /* justify-content: space-between;
+  align-items: flex-start; */
+}
+
+/* this is the description content with picture */
+.box1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  width: 80%;
+  margin: 0 auto;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 5px 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+.text-content h2 {
+
+}
+.text-content p {
+
+}
+
+.profile_pic {
+  width: 300px;
+  height: 300px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+/* END the description content with picture */
+
+/* Start of Media */
+
+.box2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* gap: 20px; */
+  width: 80%;
+  margin: 25px auto;
+  padding: 10px;
+  background-color: white;
+  align-content: center;
+  flex-direction: column;
+  box-shadow: 5px 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+.inline-list {
+  display: flex;
+  gap: 20px;
+  /* justify-content: center; */
+}
+
+.inline-list li {
+  display: inline-block;
+
+}
+
+.box2 h2 {
+  margin: 5px 0 5px 0;
+  /* text-align: center; */
+}
+
+.box2 ul {
+  margin: 5px 0 5px 0;
+}
+
+i {
+  font-size: 30px;
+}
